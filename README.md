@@ -28,6 +28,17 @@ npx serve ui
 
 The application should be served locally at `http://localhost:3000`.
 
+**Screenshots**
+---------------
+
+Dashboard after an ingestion run: two valid CSVs processed, one corrupted file rejected with its reason.
+
+![File Metadata Dashboard](docs/screenshots/dashboard.png)
+
+Empty state, when no files have been ingested yet:
+
+![Empty state](docs/screenshots/empty-state.png)
+
 * * * * *
 
 **Table of Contents**
